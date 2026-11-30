@@ -4,14 +4,14 @@ Toronto Music Listings ·
 Toronto Live Music Events
 Toronto Live Music ◆ Concerts ◆ Club Shows ◆ DIY ◆ Jazz ◆ Punk ◆ Electronic ◆ Folk ◆ Updated Daily ◆ Toronto Live Music ◆ Concerts ◆ Club Shows ◆ DIY ◆ Jazz ◆ Punk ◆ Electronic ◆ Folk ◆ Updated Daily ◆ Toronto Live Music ◆ Concerts ◆ Club Shows ◆ DIY ◆ Jazz ◆ Punk ◆ Electronic ◆ Folk ◆ Updated Daily ◆ Toronto Live Music ◆ Concerts ◆ Club Shows ◆ DIY ◆ Jazz ◆ Punk ◆ Electronic ◆ Folk ◆ Updated Daily ◆
 Toronto Live Music ◆ Concerts ◆ Club Shows ◆ DIY ◆ Jazz ◆ Punk ◆ Electronic ◆ Folk ◆ Updated Daily ◆ Toronto Live Music ◆ Concerts ◆ Club Shows ◆ DIY ◆ Jazz ◆ Punk ◆ Electronic ◆ Folk ◆ Updated Daily ◆ Toronto Live Music ◆ Concerts ◆ Club Shows ◆ DIY ◆ Jazz ◆ Punk ◆ Electronic ◆ Folk ◆ Updated Daily ◆ Toronto Live Music ◆ Concerts ◆ Club Shows ◆ DIY ◆ Jazz ◆ Punk ◆ Electronic ◆ Folk ◆ Updated Daily ◆
-Updated Nov 23 2026
+Updated Nov 30 2026
 Open main menu
 T
 Toronto Music Listings
 Events
 Venues
 About
-Updated Nov 23 2026
+Updated Nov 30 2026
 Submit Event
 Events
 Venues
@@ -34,7 +34,6 @@ Annabel's Music Hall
 Annette Studios
 Arraymusic
 Bambi's
-Bevy
 Black Swan Tavern
 Bovine Sex Club
 BSMT 254
@@ -43,7 +42,6 @@ Cassette
 Castro's Lounge
 CBC Glenn Gould Studio
 CBC Toronto Broadcast Centre
-C'est What
 Christ Church Deer Park
 Coca Cola Coliseum
 CODA
@@ -62,7 +60,6 @@ Ground Control
 Handlebar
 Harbourfront Centre
 Hard Luck Bar
-Hemingway's
 Hirut Cafe
 History
 Hugh's Room
@@ -72,7 +69,6 @@ Junction Underground
 Koerner Hall
 Lee's Palace
 Linsmore Tavern
-Lions & Sun Bar & Lounge
 Low Bar
 Lula Lounge
 Massey Hall
@@ -80,11 +76,9 @@ Mazzoleni Concert Hall
 Meridian Arts Centre
 Meridian Hall
 Mossop's Social House
-MY HOUSE
 No No Room
 Noonan's Pub
 Osler Records
-Primal Note Studios
 Queen Elizabeth Theatre
 RBC Amphitheatre
 Rebel
@@ -106,9 +100,7 @@ TD Music Hall
 Temerty Theatre
 The Baby G
 The Bad Angel
-The Berczy Tavern
 The Cameron House
-The Citadel: Ross Centre for Dance
 The Comfort Zone
 The Concert Hall
 The Dance Cave
@@ -148,7 +140,6 @@ Annabel's Music Hall
 Annette Studios
 Arraymusic
 Bambi's
-Bevy
 Black Swan Tavern
 Bovine Sex Club
 BSMT 254
@@ -157,7 +148,6 @@ Cassette
 Castro's Lounge
 CBC Glenn Gould Studio
 CBC Toronto Broadcast Centre
-C'est What
 Christ Church Deer Park
 Coca Cola Coliseum
 CODA
@@ -176,7 +166,6 @@ Ground Control
 Handlebar
 Harbourfront Centre
 Hard Luck Bar
-Hemingway's
 Hirut Cafe
 History
 Hugh's Room
@@ -186,7 +175,6 @@ Junction Underground
 Koerner Hall
 Lee's Palace
 Linsmore Tavern
-Lions & Sun Bar & Lounge
 Low Bar
 Lula Lounge
 Massey Hall
@@ -194,11 +182,9 @@ Mazzoleni Concert Hall
 Meridian Arts Centre
 Meridian Hall
 Mossop's Social House
-MY HOUSE
 No No Room
 Noonan's Pub
 Osler Records
-Primal Note Studios
 Queen Elizabeth Theatre
 RBC Amphitheatre
 Rebel
@@ -220,9 +206,7 @@ TD Music Hall
 Temerty Theatre
 The Baby G
 The Bad Angel
-The Berczy Tavern
 The Cameron House
-The Citadel: Ross Centre for Dance
 The Comfort Zone
 The Concert Hall
 The Dance Cave

@@ -204,6 +204,10 @@
   "tracks": 10
  },
  {
+  "name": "ENMY",
+  "tracks": 10
+ },
+ {
   "name": "Exit Eden",
   "tracks": 10
  },
@@ -373,10 +377,6 @@
  },
  {
   "name": "Catch Your Breath",
-  "tracks": 5
- },
- {
-  "name": "ENMY",
   "tracks": 5
  },
  {
@@ -597,6 +597,10 @@
  },
  {
   "name": "As Everything Unfolds",
+  "tracks": 2
+ },
+ {
+  "name": "Atreyu",
   "tracks": 2
  },
  {

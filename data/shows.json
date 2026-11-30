@@ -1,26 +1,7 @@
 {
- "updated": "2026-11-23T21:51:42+00:00",
- "artist_count": 439,
+ "updated": "2026-11-30T23:02:12+00:00",
+ "artist_count": 440,
  "shows": [
-  {
-   "id": "tm-rZ7HnEZ1AfxapK",
-   "title": "Kingdom of Giants",
-   "artists": [
-    "Deadlands",
-    "Kingdom Of Giants"
-   ],
-   "lineup": [
-    "Kingdom of Giants",
-    "Deadlands"
-   ],
-   "date": "2026-11-28",
-   "time": "20:30:00",
-   "status": "onsale",
-   "venue": "Lee's Palace",
-   "city": "Toronto",
-   "url": "https://www.ticketweb.ca/event/kingdom-of-giants-lees-palace-tickets/14889593",
-   "source": "ticketmaster"
-  },
   {
    "id": "tm-177Zv0G6GUpf56r",
    "title": "Imminence - Axis Mundi Tour: North America 2026",
@@ -150,6 +131,28 @@
    "venue": "History Toronto",
    "city": "Toronto",
    "url": "https://www.ticketmaster.ca/currents-our-fates-lie-in-tandem-toronto-ontario-02-21-2027/event/1000655D857E31DF",
+   "source": "ticketmaster"
+  },
+  {
+   "id": "tm-rZ7HnEZ1A4vSvK",
+   "title": "Escape The Fate: The Last Goodbye Tour",
+   "artists": [
+    "Escape the Fate",
+    "The Word Alive"
+   ],
+   "lineup": [
+    "Escape the Fate",
+    "The Word Alive",
+    "Eyes Set To Kill",
+    "The Haunt",
+    "Renesans"
+   ],
+   "date": "2027-03-02",
+   "time": "18:30:00",
+   "status": "offsale",
+   "venue": "Lee's Palace",
+   "city": "Toronto",
+   "url": "https://www.ticketweb.ca/event/escape-the-fate-the-last-lees-palace-tickets/15073053",
    "source": "ticketmaster"
   },
   {
@@ -309,6 +312,21 @@
    "venue": "History Toronto",
    "city": "Toronto",
    "url": "https://www.ticketmaster.ca/royal-blood-north-america-2027-toronto-ontario-04-09-2027/event/1000655F2657F1C9",
+   "source": "ticketmaster"
+  },
+  {
+   "id": "tm-rZ7HnEZ1A4v4qS",
+   "title": "Melrose Avenue: The 50 Shades of G'Day Tour",
+   "artists": [
+    "Melrose Avenue"
+   ],
+   "lineup": [],
+   "date": "2027-04-15",
+   "time": "19:00:00",
+   "status": "offsale",
+   "venue": "Lee's Palace",
+   "city": "Toronto",
+   "url": "https://www.ticketweb.ca/event/melrose-avenue-the-50-shades-lees-palace-tickets/15055773",
    "source": "ticketmaster"
   },
   {
