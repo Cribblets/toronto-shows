@@ -84,9 +84,10 @@ def match(site, events):
     shows = []
     for ev in events:
         emb = ev.get("_embedded", {})
-        lineup = [a["name"] for a in emb.get("attractions", [])]
+        # Ticketmaster occasionally lists an attraction (or event) with no name; skip those.
+        lineup = [a["name"] for a in emb.get("attractions") or [] if a.get("name")]
         matched = {by_norm[norm(n)]["name"] for n in lineup if norm(n) in by_norm}
-        title = f" {norm(ev['name'])} "
+        title = f" {norm(ev.get('name') or '')} "
         matched |= {a["name"] for n, a in title_matchable.items() if f" {n} " in title}
         if not matched:
             continue
@@ -94,7 +95,7 @@ def match(site, events):
         dates = ev.get("dates", {})
         shows.append({
             "id": f"tm-{ev['id']}",
-            "title": ev["name"],
+            "title": ev.get("name") or ", ".join(lineup),
             "artists": sorted(matched),
             "lineup": lineup,
             "date": dates.get("start", {}).get("localDate"),
