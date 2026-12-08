@@ -46,7 +46,7 @@ def classes(ev):
 
 def is_stage_show(ev):
     cl = classes(ev)
-    if "arts & theatre" in cl and "music" not in cl:
+    if "arts & theatre" in cl and "music" not in cl or "tribute band" in cl:
         return True
     return any(set(re.findall(r"[a-z]+", n)) & STAGE_WORDS for n in cl if n != "arts & theatre")
 
@@ -81,7 +81,7 @@ def iso(dt):
 def events_between(key, start, end):
     base = {
         "apikey": key, "latlong": TORONTO, "radius": RADIUS_KM, "unit": "km",
-        "startDateTime": iso(start), "endDateTime": iso(end),
+        "classificationName": "music", "startDateTime": iso(start), "endDateTime": iso(end),
         "size": PAGE_SIZE, "sort": "date,asc",
     }
     first = get({**base, "page": 0})
@@ -111,8 +111,12 @@ def match(site, events):
         # Ticketmaster occasionally lists an attraction (or event) with no name; skip those.
         lineup = [a["name"] for a in emb.get("attractions") or [] if a.get("name")]
         matched = {by_norm[norm(n)]["name"] for n in lineup if norm(n) in by_norm}
-        title = f" {norm(ev.get('name') or '')} "
-        matched |= {a["name"] for n, a in title_matchable.items() if f" {n} " in title}
+        # Fall back to the event title only when Ticketmaster lists no performers. When it does
+        # and none is a playlist artist, a name in the title is a tribute, a stage production
+        # ("Michael Jackson - Legacy") or a coincidence ("Skeete - Unfinished Business Tour").
+        if not lineup:
+            title = f" {norm(ev.get('name') or '')} "
+            matched |= {a["name"] for n, a in title_matchable.items() if f" {n} " in title}
         if not matched:
             continue
         venue = (emb.get("venues") or [{}])[0]

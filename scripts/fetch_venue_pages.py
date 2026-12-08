@@ -18,13 +18,12 @@ PAGES = {
         "lees-palace": "https://www.leespalace.com/",
         "horseshoe-tavern": "https://www.horseshoetavern.com/",
         "garrison": "https://www.garrisontoronto.com/",
-        "hard-luck": "https://www.hardluckbar.com/events",
+        "hard-luck": "https://www.hardluckbar.com/",
         "bovine-sex-club": "https://www.bovinesexclub.com/",
         "collective-concerts": "https://www.collectiveconcerts.com/",
         "toronto-music-listings": "https://torontomusiclistings.com/",
         "opera-house": "https://www.theoperahousetoronto.com/",
         "sneaky-dees": "https://www.sneakydees.com/events",
-        "monarch-tavern": "https://www.themonarchtavern.com/",
         "baby-g": "https://www.thebabyg.com/",
         "ink-tickets": "https://inktickets.com/",  # Rebel, DPRTMNT, NOIR, History (INK shows)
     },
@@ -42,7 +41,6 @@ PAGES = {
         "dice-toronto": "https://dice.fm/browse/toronto",
         "toronto-music-listings": "https://torontomusiclistings.com/",
         "getonthelist": "https://www.getonthelist.ca/",
-        "standard-time": "https://www.standardtimeto.com/",
     },
 }
 
