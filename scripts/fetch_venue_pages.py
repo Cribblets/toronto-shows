@@ -8,6 +8,7 @@ import html
 import json
 import re
 import sys
+import time
 import urllib.request
 from pathlib import Path
 
@@ -67,16 +68,31 @@ def tribe_events_to_text(raw):
     return "\n\n---\n\n".join(blocks)
 
 
+def download(url):
+    """Fetch a page, retrying once after a pause (some venue hosts reset or rate-limit bursts)."""
+    for attempt in range(2):
+        try:
+            req = urllib.request.Request(url, headers=UA)
+            return urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace")
+        except Exception:  # noqa: BLE001
+            if attempt:
+                raise
+            time.sleep(10)
+
+
 def main():
+    cache = {}  # the same page can feed both sites; download it once
     for out_dir, pages in PAGES.items():
         out_dir.mkdir(parents=True, exist_ok=True)
         for name, url in pages.items():
             try:
-                req = urllib.request.Request(url, headers=UA)
-                raw = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace")
-                text = tribe_events_to_text(raw) if "/wp-json/tribe/" in url else to_text(raw)
+                if url not in cache:
+                    raw = download(url)
+                    cache[url] = tribe_events_to_text(raw) if "/wp-json/tribe/" in url else to_text(raw)
+                    time.sleep(1)
+                text = cache[url]
             except Exception as e:  # noqa: BLE001 - one broken venue site shouldn't stop the rest
-                print(f"{name}: failed ({e})", file=sys.stderr)
+                print(f"{name}: failed ({e}); keeping the previous snapshot", file=sys.stderr)
                 continue
             (out_dir / f"{name}.txt").write_text(f"Source: {url}\n\n{text}\n")
             print(f"{out_dir.relative_to(DATA.parent)}/{name}.txt: {len(text)} chars")
