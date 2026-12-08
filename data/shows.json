@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:02:12+00:00",
+ "updated": "2026-12-08T19:14:57+00:00",
  "artist_count": 440,
  "shows": [
   {
@@ -149,7 +149,7 @@
    ],
    "date": "2027-03-02",
    "time": "18:30:00",
-   "status": "offsale",
+   "status": "onsale",
    "venue": "Lee's Palace",
    "city": "Toronto",
    "url": "https://www.ticketweb.ca/event/escape-the-fate-the-last-lees-palace-tickets/15073053",
@@ -278,6 +278,28 @@
    "source": "ticketmaster"
   },
   {
+   "id": "tm-1A8Zk4yGkd0mW_D",
+   "title": "Dayseeker: The Creature In The Black Night Tour",
+   "artists": [
+    "Dayseeker",
+    "Fit For A King",
+    "Rain City Drive"
+   ],
+   "lineup": [
+    "Dayseeker",
+    "Fit for a King",
+    "Rain City Drive",
+    "Colorblind"
+   ],
+   "date": "2027-03-23",
+   "time": "19:00:00",
+   "status": "onsale",
+   "venue": "The Theatre at Great Canadian Toronto",
+   "city": "Toronto",
+   "url": "https://www.ticketmaster.ca/dayseeker-the-creature-in-the-black-toronto-ontario-03-23-2027/event/10006579E4BBD67B",
+   "source": "ticketmaster"
+  },
+  {
    "id": "tm-1A8Zk44GkdtVTuR",
    "title": "The Plot In You: WORLD TOUR: PART 1",
    "artists": [
@@ -323,7 +345,7 @@
    "lineup": [],
    "date": "2027-04-15",
    "time": "19:00:00",
-   "status": "offsale",
+   "status": "onsale",
    "venue": "Lee's Palace",
    "city": "Toronto",
    "url": "https://www.ticketweb.ca/event/melrose-avenue-the-50-shades-lees-palace-tickets/15055773",
@@ -349,6 +371,44 @@
    "source": "ticketmaster"
   },
   {
+   "id": "tm-1A8ZkpeGkdEGimB",
+   "title": "Carpenter Brut - The End Complete Tour + Drab Majesty & Sacred Skin",
+   "artists": [
+    "Carpenter Brut"
+   ],
+   "lineup": [
+    "Carpenter Brut",
+    "Drab Majesty",
+    "Sacred Skin"
+   ],
+   "date": "2027-05-04",
+   "time": "18:00:00",
+   "status": "offsale",
+   "venue": "REBEL",
+   "city": "Toronto",
+   "url": "https://www.ticketmaster.ca/carpenter-brut-the-end-complete-tour-toronto-ontario-05-04-2027/event/10006582E732CBBA",
+   "source": "ticketmaster"
+  },
+  {
+   "id": "tm-168Zkp70SZAC66de",
+   "title": "The Hu & Apocalyptica",
+   "artists": [
+    "Apocalyptica"
+   ],
+   "lineup": [
+    "The HU",
+    "Apocalyptica",
+    "SKÁLD"
+   ],
+   "date": "2027-05-09",
+   "time": "19:00:00",
+   "status": "offsale",
+   "venue": "The Theatre at Great Canadian Toronto",
+   "city": "Toronto",
+   "url": "https://www.ticketmaster.ca/the-hu-apocalyptica-toronto-ontario-05-09-2027/event/10006584933D6621",
+   "source": "ticketmaster"
+  },
+  {
    "id": "tm-1AvZZ_3GklTRH3z",
    "title": "The Warning - Everything's Falling World Tour",
    "artists": [
@@ -364,6 +424,26 @@
    "venue": "History Toronto",
    "city": "Toronto",
    "url": "https://www.ticketmaster.ca/the-warning-everythings-falling-world-tour-toronto-ontario-05-11-2027/event/1000652AFFBFC4B8",
+   "source": "ticketmaster"
+  },
+  {
+   "id": "tm-1A8ZkpeGkdW9rtQ",
+   "title": "Point North",
+   "artists": [
+    "Not Enough Space",
+    "Royale Lynn"
+   ],
+   "lineup": [
+    "Point North",
+    "Not Enough Space",
+    "Royale Lynn"
+   ],
+   "date": "2027-05-16",
+   "time": "18:30:00",
+   "status": "offsale",
+   "venue": "The Mod Club",
+   "city": "Toronto",
+   "url": "https://www.ticketmaster.ca/point-north-toronto-ontario-05-16-2027/event/10006582FD5DEA5A",
    "source": "ticketmaster"
   }
  ]

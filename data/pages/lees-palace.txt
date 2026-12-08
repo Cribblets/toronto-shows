@@ -12,79 +12,7 @@ Booking
 FAQs
 Contact
 Upcoming Shows
-Clownvis Presley w/ Cloven Path Ministies
-Tuesday, December 1, 2026
-Door Time:
-Venue:
-Dance Cave
-19+
-$19.00
-TicketS
-Sold Out
-Charlotte Cornfield and Friendship with more eaze
-Thursday, December 3, 2026
-Door Time:
-Venue:
-Lee's Palace
-19+
-$30.00
-TicketS
-Sold Out
-Mother Tongues' Rock 'n' Roll Runway with: Bodywash (MTL) and Uncaught ( in Promise)
-Thursday, December 3, 2026
-Door Time:
-Venue:
-Dance Cave
-19+
-$37.00
-TicketS
-Sold Out
-Hello Oasis w/ Crisis Ctrl Club
-Friday, December 4, 2026
-Door Time:
-Venue:
-Dance Cave
-19+
-$25.00
-TicketS
-Sold Out
-The Brokes
-Friday, December 4, 2026
-Door Time:
-Venue:
-Lee's Palace
-19+
-$36.86
-TicketS
-Sold Out
-We are Scientists: Playing "With Love & Squalor" In Full w/ Dirt Buyer
-Saturday, December 5, 2026
-Door Time:
-Venue:
-Lee's Palace
-19+
-$30.00
-TicketS
-Sold Out
-Proud To Be Canadian w/ Stephen Diego, Carina + More!
-Saturday, December 5, 2026
-Door Time:
-Venue:
-Dance Cave
-19+
-$20.00
-TicketS
-Sold Out
-Darkest Hour w/ Judiciary & Kill Chain
-Monday, December 7, 2026
-Door Time:
-Venue:
-Lee's Palace
-19+
-$30.00
-TicketS
-Sold Out
-Scott Helman *SOLD OUT*
+Scott Helman *SOLD OUT* with Aldous Alma
 Thursday, December 10, 2026
 Door Time:
 Venue:
@@ -119,7 +47,7 @@ Dance Cave
 $22.60
 TicketS
 Sold Out
-Scott Helman
+Scott Helman with DAPHNE
 Saturday, December 12, 2026
 Door Time:
 Venue:
@@ -146,7 +74,7 @@ Lee's Palace
 $25.00
 TicketS
 Sold Out
-Itsarius & Lynnic
+Itsarius & Lynnic w/ Dean Guest
 Thursday, December 17, 2026
 Door Time:
 Venue:
@@ -182,6 +110,15 @@ Lee's Palace
 $20.00
 TicketS
 Sold Out
+Disorder Dark Danz December At The Cave
+Saturday, December 19, 2026
+Door Time:
+Venue:
+Dance Cave
+19+
+$15.00
+TicketS
+Sold Out
 Christmas Under The Roof
 Saturday, December 26, 2026
 Door Time:
@@ -199,6 +136,24 @@ Lee's Palace
 19+
 TicketS
 Sold Out
+Lucid Smog Disorder w/ Mirrage & The Young Scones
+Saturday, January 9, 2027
+Door Time:
+Venue:
+Lee's Palace
+19+
+$22.50
+TicketS
+Sold Out
+Saharan & Maajins
+Thursday, January 14, 2027
+Door Time:
+Venue:
+Lee's Palace
+19+
+$25.00
+TicketS
+Sold Out
 Glee Night
 Friday, January 15, 2027
 Door Time:
@@ -206,6 +161,24 @@ Venue:
 Lee's Palace
 19+
 $16.00
+TicketS
+Sold Out
+TRL
+Saturday, January 16, 2027
+Door Time:
+Venue:
+Lee's Palace
+19+
+$20.00
+TicketS
+Sold Out
+Broadway Rave
+Friday, January 22, 2027
+Door Time:
+Venue:
+Lee's Palace
+19+
+$25.00
 TicketS
 Sold Out
 Something Strange Sideshow Festival
@@ -307,6 +280,15 @@ Lee's Palace
 $30.00
 TicketS
 Sold Out
+Escape The Fate: The Last Goodbye Tour
+Tuesday, March 2, 2027
+Door Time:
+Venue:
+Lee's Palace
+19+
+$40.00
+TicketS
+Sold Out
 Failboat & Jaymoji - The Stupid Simple Gameshow
 Thursday, March 4, 2027
 Door Time:
@@ -343,6 +325,15 @@ Lee's Palace
 $24.50
 TicketS
 Sold Out
+Victor Jones Broken Brain Tour
+Friday, March 12, 2027
+Door Time:
+Venue:
+Lee's Palace
+19+
+$25.00
+TicketS
+Sold Out
 TYR & Dynazty
 Sunday, March 14, 2027
 Door Time:
@@ -359,6 +350,33 @@ Venue:
 Lee's Palace
 19+
 $30.00
+TicketS
+Sold Out
+Seán Dagher
+Saturday, March 20, 2027
+Door Time:
+Venue:
+Dance Cave
+19+
+$25.00
+TicketS
+Sold Out
+Nero's Day At Disneyland w/ Switch Angel
+Friday, April 2, 2027
+Door Time:
+Venue:
+Dance Cave
+19+
+$27.50
+TicketS
+Sold Out
+Shayfer James w/ Candi Carpenter
+Sunday, April 4, 2027
+Door Time:
+Venue:
+Lee's Palace
+All Ages
+$25.00
 TicketS
 Sold Out
 Omar Souleyman
@@ -386,6 +404,24 @@ Venue:
 Lee's Palace
 19+
 $32.50
+TicketS
+Sold Out
+Temples
+Tuesday, April 20, 2027
+Door Time:
+Venue:
+Lee's Palace
+19+
+$32.50
+TicketS
+Sold Out
+Fat Dog
+Sunday, April 25, 2027
+Door Time:
+Venue:
+Lee's Palace
+19+
+$27.50
 TicketS
 Sold Out
 Actors w/ Bonnie Trash
@@ -474,35 +510,35 @@ TicketS
 Sold Out
 View Full Calendar
 Just Announced
-Melrose Avenue w/ Nate Vickers, Bailey Spinn & Vampp
-April 15, 2027
+Disorder Dark Danz December At The Cave
+December 19, 2026
 Learn More!
-Annual Tribute to the King of Reggae
-February 6, 2027
+Broadway Rave
+January 22, 2027
 Learn More!
-FUN FEST with WESLEY OU B2B Jason Y, HAROCORE, JSHZ B2B Tokenz & more
-February 19, 2027
+Saharan & Maajins
+January 14, 2027
 Learn More!
-TYR & Dynazty
-March 14, 2027
+Temples
+April 20, 2027
 Learn More!
-Harry Potter and The Toronto Rave
-December 26, 2026
+Lucid Smog Disorder w/ Mirrage & The Young Scones
+January 9, 2027
 Learn More!
-Failboat & Jaymoji - The Stupid Simple Gameshow
-March 4, 2027
+Nero's Day At Disneyland w/ Switch Angel
+April 2, 2027
 Learn More!
-School Night ft. sunncaat, Gritfall, Troy Snaterse & Next Week's Washing
-December 10, 2026
+Victor Jones Broken Brain Tour
+March 12, 2027
 Learn More!
-Islandman
-March 9, 2027
+Seán Dagher
+March 20, 2027
 Learn More!
-Christmas Under The Roof
-December 26, 2026
+TRL
+January 16, 2027
 Learn More!
-Delta Goodrem
-May 8, 2027
+Fat Dog
+April 25, 2027
 Learn More!
 Local Ticket Outlets
 Rotate THis

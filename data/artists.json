@@ -160,15 +160,15 @@
   "tracks": 12
  },
  {
+  "name": "Normandie",
+  "tracks": 12
+ },
+ {
   "name": "Dream State",
   "tracks": 11
  },
  {
   "name": "Letters from the Fire",
-  "tracks": 11
- },
- {
-  "name": "Normandie",
   "tracks": 11
  },
  {
@@ -304,6 +304,10 @@
   "tracks": 8
  },
  {
+  "name": "Rain City Drive",
+  "tracks": 8
+ },
+ {
   "name": "SLAVES",
   "tracks": 8
  },
@@ -333,10 +337,6 @@
  },
  {
   "name": "Nevertel",
-  "tracks": 7
- },
- {
-  "name": "Rain City Drive",
   "tracks": 7
  },
  {
@@ -473,6 +473,10 @@
  },
  {
   "name": "Archers",
+  "tracks": 3
+ },
+ {
+  "name": "Bridges Ablaze",
   "tracks": 3
  },
  {
@@ -621,10 +625,6 @@
  },
  {
   "name": "Bloc Party",
-  "tracks": 2
- },
- {
-  "name": "Bridges Ablaze",
   "tracks": 2
  },
  {

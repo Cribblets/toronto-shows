@@ -1,24 +1,7 @@
 {
- "updated": "2026-11-30T23:02:12+00:00",
+ "updated": "2026-12-08T19:14:57+00:00",
  "artist_count": 2818,
  "shows": [
-  {
-   "id": "tm-1A8ZkfkGkdjvqF8",
-   "title": "Gallant: Celebrating A Decade Of Ology",
-   "artists": [
-    "Gallant"
-   ],
-   "lineup": [
-    "Gallant"
-   ],
-   "date": "2026-12-06",
-   "time": "19:00:00",
-   "status": "onsale",
-   "venue": "The Mod Club",
-   "city": "Toronto",
-   "url": "https://www.ticketmaster.ca/gallant-celebrating-a-decade-of-ology-toronto-ontario-12-06-2026/event/10006506DC05D210",
-   "source": "ticketmaster"
-  },
   {
    "id": "tm-rZ7HnEZ1Af1b17",
    "title": "Eelke Kleijn (Live)",
@@ -84,6 +67,23 @@
    "venue": "CODA",
    "city": "Toronto",
    "url": "https://www.ticketweb.ca/event/odd-mob-the-official-coda-tickets/14402294",
+   "source": "ticketmaster"
+  },
+  {
+   "id": "tm-rZ7HnEZ1A4eA_K",
+   "title": "GORGON CITY",
+   "artists": [
+    "Gorgon City"
+   ],
+   "lineup": [
+    "Gorgon City"
+   ],
+   "date": "2027-01-01",
+   "time": "22:00:00",
+   "status": "onsale",
+   "venue": "REBEL",
+   "city": "Toronto",
+   "url": "https://www.ticketweb.ca/event/gorgon-city-rebel-tickets/15085653",
    "source": "ticketmaster"
   },
   {
@@ -633,6 +633,23 @@
    "source": "ticketmaster"
   },
   {
+   "id": "tm-1A8ZkpeGkeE2JW4",
+   "title": "Skeete - Unfinished Business Tour",
+   "artists": [
+    "Unfinished Business"
+   ],
+   "lineup": [
+    "Skeete"
+   ],
+   "date": "2027-03-22",
+   "time": "19:00:00",
+   "status": "onsale",
+   "venue": "The Drake Hotel",
+   "city": "Toronto",
+   "url": "https://www.ticketmaster.ca/skeete-unfinished-business-tour-toronto-ontario-03-22-2027/event/10006582A73E6F55",
+   "source": "ticketmaster"
+  },
+  {
    "id": "tm-1A8Zk4YGkdLvCUY",
    "title": "Skeete - Unfinished Business Tour",
    "artists": [
@@ -702,6 +719,24 @@
    "source": "ticketmaster"
   },
   {
+   "id": "tm-1k7ZvPOzGA5sfme",
+   "title": "Absolutely: Paracosm the Tour",
+   "artists": [
+    "Absolutely"
+   ],
+   "lineup": [
+    "Absolutely",
+    "NOAH NOAH"
+   ],
+   "date": "2027-04-21",
+   "time": "18:30:00",
+   "status": "offsale",
+   "venue": "The Mod Club",
+   "city": "Toronto",
+   "url": "https://www.ticketmaster.ca/absolutely-paracosm-the-tour-toronto-ontario-04-21-2027/event/100065838BC54B82",
+   "source": "ticketmaster"
+  },
+  {
    "id": "tm-177Zv0G65QU93Gl",
    "title": "Nothing But Thieves: The Stray Dogs World Tour",
    "artists": [
@@ -750,6 +785,23 @@
    "venue": "Sunnyside Pavilion",
    "city": "Toronto",
    "url": "https://www.ticketweb.ca/event/sunnyside-sessions-with-marsh-sunnyside-pavilion-tickets/14451064",
+   "source": "ticketmaster"
+  },
+  {
+   "id": "tm-1AvZZ_9Gkw3F77H",
+   "title": "The Australian Bee Gees Show",
+   "artists": [
+    "Bee Gees"
+   ],
+   "lineup": [
+    "The Australian Bee Gees Show (Touring)"
+   ],
+   "date": "2027-06-05",
+   "time": "19:30:00",
+   "status": "onsale",
+   "venue": "The Arena at Pickering Casino Resort",
+   "city": "Pickering",
+   "url": "https://www.ticketmaster.ca/the-australian-bee-gees-show-pickering-ontario-06-05-2027/event/1000657C9220413C",
    "source": "ticketmaster"
   },
   {

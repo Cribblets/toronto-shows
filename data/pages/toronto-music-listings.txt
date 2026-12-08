@@ -1,17 +1,17 @@
 Source: https://torontomusiclistings.com/
 
-Toronto Music Listings ·
 Toronto Live Music Events
+· Toronto Music Listings
 Toronto Live Music ◆ Concerts ◆ Club Shows ◆ DIY ◆ Jazz ◆ Punk ◆ Electronic ◆ Folk ◆ Updated Daily ◆ Toronto Live Music ◆ Concerts ◆ Club Shows ◆ DIY ◆ Jazz ◆ Punk ◆ Electronic ◆ Folk ◆ Updated Daily ◆ Toronto Live Music ◆ Concerts ◆ Club Shows ◆ DIY ◆ Jazz ◆ Punk ◆ Electronic ◆ Folk ◆ Updated Daily ◆ Toronto Live Music ◆ Concerts ◆ Club Shows ◆ DIY ◆ Jazz ◆ Punk ◆ Electronic ◆ Folk ◆ Updated Daily ◆
 Toronto Live Music ◆ Concerts ◆ Club Shows ◆ DIY ◆ Jazz ◆ Punk ◆ Electronic ◆ Folk ◆ Updated Daily ◆ Toronto Live Music ◆ Concerts ◆ Club Shows ◆ DIY ◆ Jazz ◆ Punk ◆ Electronic ◆ Folk ◆ Updated Daily ◆ Toronto Live Music ◆ Concerts ◆ Club Shows ◆ DIY ◆ Jazz ◆ Punk ◆ Electronic ◆ Folk ◆ Updated Daily ◆ Toronto Live Music ◆ Concerts ◆ Club Shows ◆ DIY ◆ Jazz ◆ Punk ◆ Electronic ◆ Folk ◆ Updated Daily ◆
-Updated Nov 30 2026
+Updated Dec 08 2026
 Open main menu
 T
 Toronto Music Listings
 Events
 Venues
 About
-Updated Nov 30 2026
+Updated Dec 08 2026
 Submit Event
 Events
 Venues
@@ -41,7 +41,7 @@ Burdock Music Hall
 Cassette
 Castro's Lounge
 CBC Glenn Gould Studio
-CBC Toronto Broadcast Centre
+C'est What
 Christ Church Deer Park
 Coca Cola Coliseum
 CODA
@@ -49,6 +49,7 @@ CONTXT by Trane
 Dina's Tavern
 DPRTMNT
 Drake Underground
+Drom Taberna
 Drums N Flats
 El Mocambo
 Four Seasons Centre for the Performing Arts
@@ -60,6 +61,8 @@ Ground Control
 Handlebar
 Harbourfront Centre
 Hard Luck Bar
+Hart House
+Hemingway's
 Hirut Cafe
 History
 Hugh's Room
@@ -76,13 +79,14 @@ Mazzoleni Concert Hall
 Meridian Arts Centre
 Meridian Hall
 Mossop's Social House
-No No Room
+MY HOUSE
 Noonan's Pub
 Osler Records
 Queen Elizabeth Theatre
 RBC Amphitheatre
 Rebel
 Redwood Theatre
+Revival
 Rhythm
 Rivoli
 Rogers Centre
@@ -100,6 +104,7 @@ TD Music Hall
 Temerty Theatre
 The Baby G
 The Bad Angel
+The Berczy Tavern
 The Cameron House
 The Comfort Zone
 The Concert Hall
@@ -112,11 +117,13 @@ The Great Hall
 The Horseshoe Tavern
 The Mod Club
 The Monarch Tavern
+The Only Cafe
 The Opera House
 The Painted Lady
 The Phoenix Concert Theatre
 The Pilot
 The Piston
+The Reservoir Lounge
 The Rex
 The Rockpile
 The Root Down
@@ -147,7 +154,7 @@ Burdock Music Hall
 Cassette
 Castro's Lounge
 CBC Glenn Gould Studio
-CBC Toronto Broadcast Centre
+C'est What
 Christ Church Deer Park
 Coca Cola Coliseum
 CODA
@@ -155,6 +162,7 @@ CONTXT by Trane
 Dina's Tavern
 DPRTMNT
 Drake Underground
+Drom Taberna
 Drums N Flats
 El Mocambo
 Four Seasons Centre for the Performing Arts
@@ -166,6 +174,8 @@ Ground Control
 Handlebar
 Harbourfront Centre
 Hard Luck Bar
+Hart House
+Hemingway's
 Hirut Cafe
 History
 Hugh's Room
@@ -182,13 +192,14 @@ Mazzoleni Concert Hall
 Meridian Arts Centre
 Meridian Hall
 Mossop's Social House
-No No Room
+MY HOUSE
 Noonan's Pub
 Osler Records
 Queen Elizabeth Theatre
 RBC Amphitheatre
 Rebel
 Redwood Theatre
+Revival
 Rhythm
 Rivoli
 Rogers Centre
@@ -206,6 +217,7 @@ TD Music Hall
 Temerty Theatre
 The Baby G
 The Bad Angel
+The Berczy Tavern
 The Cameron House
 The Comfort Zone
 The Concert Hall
@@ -218,11 +230,13 @@ The Great Hall
 The Horseshoe Tavern
 The Mod Club
 The Monarch Tavern
+The Only Cafe
 The Opera House
 The Painted Lady
 The Phoenix Concert Theatre
 The Pilot
 The Piston
+The Reservoir Lounge
 The Rex
 The Rockpile
 The Root Down
