@@ -27,6 +27,28 @@ SITES = [DATA, DATA / "electronic"]
 # is too generic to find inside a title.
 TITLE_WORDS = set("""a all and at b2b club day dj feat friend friends ft his her in live my night of on
 our party plus presents r show special the tour vs with x you your""".split())
+# Theatre productions, musicals and other stage shows aren't concerts, even when
+# Ticketmaster files them under music or their title borrows a playlist artist's name.
+STAGE_WORDS = {"theatre", "theater", "musical", "musicals", "broadway", "opera", "ballet", "comedy"}
+SKIP_SEGMENTS = {"sports", "film"}
+
+
+def classes(ev):
+    """Every segment/genre/subgenre name Ticketmaster gives the event, lowercased."""
+    names = set()
+    for c in ev.get("classifications") or []:
+        for k in ("segment", "genre", "subGenre", "type", "subType"):
+            n = ((c.get(k) or {}).get("name") or "").strip().lower()
+            if n and n != "undefined":
+                names.add(n)
+    return names
+
+
+def is_stage_show(ev):
+    cl = classes(ev)
+    if "arts & theatre" in cl and "music" not in cl:
+        return True
+    return any(set(re.findall(r"[a-z]+", n)) & STAGE_WORDS for n in cl if n != "arts & theatre")
 
 
 def norm(s):
@@ -59,7 +81,7 @@ def iso(dt):
 def events_between(key, start, end):
     base = {
         "apikey": key, "latlong": TORONTO, "radius": RADIUS_KM, "unit": "km",
-        "classificationName": "music", "startDateTime": iso(start), "endDateTime": iso(end),
+        "startDateTime": iso(start), "endDateTime": iso(end),
         "size": PAGE_SIZE, "sort": "date,asc",
     }
     first = get({**base, "page": 0})
@@ -83,6 +105,8 @@ def match(site, events):
 
     shows = []
     for ev in events:
+        if classes(ev) & SKIP_SEGMENTS or is_stage_show(ev):
+            continue
         emb = ev.get("_embedded", {})
         # Ticketmaster occasionally lists an attraction (or event) with no name; skip those.
         lineup = [a["name"] for a in emb.get("attractions") or [] if a.get("name")]
@@ -104,6 +128,7 @@ def match(site, events):
             "venue": venue.get("name"),
             "city": (venue.get("city") or {}).get("name"),
             "url": ev.get("url"),
+            "category": sorted(classes(ev)),
             "source": "ticketmaster",
         })
 

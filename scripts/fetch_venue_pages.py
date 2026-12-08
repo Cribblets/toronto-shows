@@ -18,20 +18,31 @@ PAGES = {
         "lees-palace": "https://www.leespalace.com/",
         "horseshoe-tavern": "https://www.horseshoetavern.com/",
         "garrison": "https://www.garrisontoronto.com/",
-        "hard-luck": "https://www.hardluckbar.com/",
+        "hard-luck": "https://www.hardluckbar.com/events",
         "bovine-sex-club": "https://www.bovinesexclub.com/",
         "collective-concerts": "https://www.collectiveconcerts.com/",
         "toronto-music-listings": "https://torontomusiclistings.com/",
+        "opera-house": "https://www.theoperahousetoronto.com/",
+        "sneaky-dees": "https://www.sneakydees.com/events",
+        "monarch-tavern": "https://www.themonarchtavern.com/",
+        "baby-g": "https://www.thebabyg.com/",
+        "ink-tickets": "https://inktickets.com/",  # Rebel, DPRTMNT, NOIR, History (INK shows)
     },
     DATA / "electronic" / "pages": {
         "coda": "https://codatoronto.com/events",
         "wiggle-room": "https://wiggleroomtoronto.com/wp-json/tribe/events/v1/events?per_page=100",
+        "revival": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/events?per_page=100",
+        "ink-tickets": "https://inktickets.com/",  # Rebel, DPRTMNT, NOIR, History: months ahead, unlike rebel.txt
         "rebel": "https://www.rebeltoronto.com/",
         "toybox": "https://www.toyboxtoronto.com/",
         "dprtmnt": "https://www.dprtmnt.com/",
+        "lees-palace-dance-cave": "https://www.leespalace.com/",  # Dance Cave club nights
         "embrace-presents": "https://www.embracepresents.com/",
+        "embrace-presents-2": "https://www.embracepresents.com/page/2/",
         "dice-toronto": "https://dice.fm/browse/toronto",
         "toronto-music-listings": "https://torontomusiclistings.com/",
+        "getonthelist": "https://www.getonthelist.ca/",
+        "standard-time": "https://www.standardtimeto.com/",
     },
 }
 

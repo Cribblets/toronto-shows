@@ -1,5 +1,19 @@
 [
   {
+    "id": "claude-mark-farina-2026-12-12",
+    "title": "Mark Farina at Groovin' in the Park Holiday Family Reunion",
+    "artists": [
+      "Mark Farina"
+    ],
+    "date": "2026-12-12",
+    "time": "21:30:00",
+    "venue": "Revival",
+    "city": "Toronto",
+    "url": "https://www.revivaleventvenue.ca/event/mark-farina-at-groovin-in-the-park-holiday-family-reunion/",
+    "source": "claude",
+    "found": "2026-12-08"
+  },
+  {
     "id": "claude-mark-farina-2026-12-13",
     "title": "Sunday SerVice: MARK FARINA [Mushroom Jazz to House Extended Set]",
     "artists": [
@@ -12,5 +26,48 @@
     "url": "https://wiggleroomtoronto.com/event/sunday-service-mark-farina-mushroom-jazz-to-house-extended-set-3/",
     "source": "claude",
     "found": "2026-11-17"
+  },
+  {
+    "id": "claude-itsarius-2026-12-17",
+    "title": "Itsarius & Lynnic w/ Dean Guest",
+    "artists": [
+      "ItsArius",
+      "Lynnic"
+    ],
+    "date": "2026-12-17",
+    "time": null,
+    "venue": "The Dance Cave",
+    "city": "Toronto",
+    "url": "https://www.leespalace.com/",
+    "source": "claude",
+    "found": "2026-12-08"
+  },
+  {
+    "id": "claude-kream-2027-01-22",
+    "title": "KREAM",
+    "artists": [
+      "KREAM"
+    ],
+    "date": "2027-01-22",
+    "time": "22:00:00",
+    "venue": "REBEL",
+    "city": "Toronto",
+    "url": "https://www.ticketweb.ca/event/kream-rebel-tickets/14385784",
+    "source": "claude",
+    "found": "2026-12-08"
+  },
+  {
+    "id": "claude-adriatique-2027-06-12",
+    "title": "Adriatique presents X Forever: Toronto",
+    "artists": [
+      "Adriatique"
+    ],
+    "date": "2027-06-12",
+    "time": "15:00:00",
+    "venue": "Port Lands",
+    "city": "Toronto",
+    "url": "https://ra.co/events/2598331",
+    "source": "claude",
+    "found": "2026-12-08"
   }
 ]
